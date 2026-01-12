@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "dotnet-signer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
